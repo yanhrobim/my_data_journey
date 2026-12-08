@@ -182,7 +182,10 @@ Com o objetivo de aprender sobre a ferramenta, consolidar conhecimento e aplicá
 	- No meu exemplo, eu fiz um PROCV para pesquisar sobre um vendedor através do ID dele, e com essa busca trazer dados informativos da tabela, como a quantidade de produtos que ele vendeu e o desempenho dele, permitindo uma análise mais individual por vendedor.
 - Enquanto eu estava criando a coluna com **SE** me deparei com uma inconsistência nos dados mesmo após a fórmula estar certa, o que aconteceu é que todos os dados estavam como "Maior que a Média" até aqueles que eram menores, e para resolver eu descobri sobre `$` dentro do Excel.
 	- `=SE(G3 > $J$2; "Maior que a Média"; "Menor que a Média")`, o objetivo de `$J$2` é fazer com que o valor seja fixo para cada linha da coluna G, pois o Excel de forma automática desce por linha, sem o `$` a fórmula de forma automática ficaria `G4 > J3`, `G5 > J4`, assim por diante, mas nas linhas abaixo de `J2` não possuem valores.
-
+- O `$` trava o que vem logo depois dele:
+	- `$B$1`: trava coluna e linha
+	- `B$1`: trava só a linha
+	- `$B1`: trava só a coluna
 ---
 
 ### | 📚 Aula 8
