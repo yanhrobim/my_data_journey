@@ -168,13 +168,20 @@ Com o objetivo de aprender sobre a ferramenta, consolidar conhecimento e aplicá
 
 ### | 📚 Aula 7
 
-#### **Dia X (DD/MM/AA)**
+#### **Dia 9 (09/12/26)**
 
 **🖋️ Tópicos da Aula:**
 - Função SE
 - Função PROCV
 
 **🧠 Aprendizados da aula:**
+- Pelo o que entendi, a função **SE** do Excel tem o objetivo de criar colunas condicionais através de uma lógica de condição, onde retorna valores se falso ou verdadeiro.
+	- No meu exemplo, eu queria definir se o desempenho do vendedor estava maior ou menor que a média, então apliquei um **SE** numa coluna criada chamada "Desempenho", onde a cada linha maior que a média (566) o resultado seria "Maior que a Média", e para linhas menores "Menor que a Média".
+
+- No meu ponto de vista, a função PROCV nos permite buscar dados em uma tabela, planilha, através de um valor passado. 
+	- No meu exemplo, eu fiz um PROCV para pesquisar sobre um vendedor através do ID dele, e com essa busca trazer dados informativos da tabela, como a quantidade de produtos que ele vendeu e o desempenho dele, permitindo uma análise mais individual por vendedor.
+- Enquanto eu estava criando a coluna com **SE** me deparei com uma inconsistência nos dados mesmo após a fórmula estar certa, o que aconteceu é que todos os dados estavam como "Maior que a Média" até aqueles que eram menores, e para resolver eu descobri sobre `$` dentro do Excel.
+	- `=SE(G3 > $J$2; "Maior que a Média"; "Menor que a Média")`, o objetivo de `$J$2` é fazer com que o valor seja fixo para cada linha da coluna G, pois o Excel de forma automática desce por linha, sem o `$` a fórmula de forma automática ficaria `G4 > J3`, `G5 > J4`, assim por diante, mas nas linhas abaixo de `J2` não possuem valores.
 
 ---
 
