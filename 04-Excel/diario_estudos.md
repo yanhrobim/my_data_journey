@@ -190,12 +190,16 @@ Com o objetivo de aprender sobre a ferramenta, consolidar conhecimento e aplicá
 
 ### | 📚 Aula 8
 
-#### **Dia X (DD/MM/AA)**
+#### **Dia 10 (09/12/26)**
 
 **🖋️ Tópicos da Aula:**
 - Função CONT.SES
 - Função SOMASES
 
 **🧠 Aprendizados da aula:**
+- Basicamente, funções com `SE` ou `SES` executam suas funcionalidades seguindo critérios.
+	- Uma observação antes de tudo, `SE` se limita a somente um critério que pode ser passado para a função, enquanto .SES permite a utilização e adição de 1 ou mais critérios.
+	- Por exemplo, `CONT.SE` ou `CONT.SES`: Já explicado anteriormente, a função `CONT.VALORES` conta as células preenchidas da coluna passada a função, `CONT.SE/CONT.SES` possuem o mesmo objetivo, porém a função começa a executar contagem através de um critério dentro da coluna, por exemplo, contar somente um valor específico.
+- -  No meu exemplo com agregações condicionais, utilizando `CONT.SES` foi possível fazer uma contagem de vendedores que tiveram um Desempenho = `Maior que a Média`. Com essa resposta da função, foi possível descobrir uma porcentagem de vendedores que tinham o desempenho melhor, através de uma divisão com a quantidade total de vendedores. 
 
 ---
